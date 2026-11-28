@@ -6,7 +6,7 @@ export default function Footer() {
   return (
     <footer className="py-12 px-4 text-white relative overflow-hidden" style={{ backgroundColor: '#187A72' }}>
       {/* Anchor - bottom right */}
-      <svg className="absolute bottom-6 right-16 opacity-10" width="60" height="80" viewBox="0 0 60 80" fill="none">
+      <svg className="absolute bottom-6 right-16 w-[clamp(1.5rem,5.86vw,2.8125rem)] h-auto opacity-10 pointer-events-none" width="60" height="80" viewBox="0 0 60 80" fill="none" aria-hidden="true">
         <circle cx="30" cy="10" r="8" stroke="white" strokeWidth="2" />
         <line x1="30" y1="18" x2="30" y2="65" stroke="white" strokeWidth="2.5" />
         <path d="M10 55 C10 70, 30 75, 30 65" stroke="white" strokeWidth="2.5" strokeLinecap="round" />
@@ -19,10 +19,10 @@ export default function Footer() {
           <div>
             <div className="mb-4">
               <Image
-                src="/assets/branding/Copy of kelpii.svg"
+                src="/assets/branding/kelpii.svg"
                 alt="Kelpie Robotics"
-                width={100}
-                height={100}
+                width={70}
+                height={70}
               />
             </div>
             <p className="text-sm text-white/80">
@@ -91,7 +91,7 @@ export default function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={s.label}
-                  className="p-2 rounded-lg text-white/70 hover:text-white hover:bg-white/10 transition-colors duration-150"
+                  className="pr-2 rounded-lg text-white/70 hover:text-white hover:bg-white/10 transition-colors duration-150"
                 >
                   {s.icon}
                 </a>

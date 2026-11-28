@@ -64,14 +64,14 @@ export default function TeamMembers() {
 
   const IconImport = ({ name }) => {
     const Icon = BsIcons[name];
-    return Icon ? <Icon className="w-10 h-10 text-white" /> : null;
+    return Icon ? <Icon className="w-7 h-7 md:w-10 md:h-10 text-white" /> : null;
   };
 
   const MemberTemplate = ({ member }) => {
     return (
-      <div className="rounded-xl overflow-hidden bg-white shadow-lg flex flex-row items-center justify-start h-full">
+      <div className="rounded-xl overflow-hidden bg-white shadow-lg flex items-center h-full p-2 gap-3">
         {member.image && (
-          <div className="relative w-24 self-stretch min-h-24 flex-shrink-0" style={{ minHeight: "6rem" }}>
+          <div className="relative w-20 h-20 sm:w-24 sm:h-24 flex-shrink-0">
             <Image
               src={member.image}
               alt={member.name}
@@ -81,13 +81,9 @@ export default function TeamMembers() {
             />
           </div>
         )}
-        <div className="py-2 px-4">
-          <div className="name-div">
-            <h2 className="text-xl text-black">{member.name}</h2>
-          </div>
-          <div className="program-div flex-auto">
-            <h3 className="text-black">{member.program}</h3>
-          </div>
+        <div className="min-w-0 flex-1 break-words">
+          <h2 className="text-base sm:text-xl text-black">{member.name}</h2>
+          <h3 className="text-sm sm:text-base text-black">{member.program}</h3>
         </div>
       </div>
     );
@@ -103,7 +99,7 @@ export default function TeamMembers() {
         >
           <div className="flex gap-3">
             <IconImport name={team.icon} />
-            <h1 className="text-5xl text-white font-bold font-tetra">{team.name}</h1>
+            <h1 className="text-3xl md:text-5xl text-white font-bold font-tetra">{team.name}</h1>
           </div>
           {collapsed ? (
             <BsChevronDown className="w-6 h-6 text-white" />
@@ -116,7 +112,7 @@ export default function TeamMembers() {
           <div>
             <div className="mt-5">
               {team.description.length === 1 ? (
-                <p className="text-white text-xl ms-3">{team.description[0]}</p>
+                <p className="text-white text-l md:text-xl ms-3">{team.description[0]}</p>
               ) : (
                 <ul className="text-white list-disc list-inside text-2xl">
                 {team.description.map((line) => (
@@ -226,11 +222,11 @@ export default function TeamMembers() {
       >
         <Navbar />
         <div
-          className="absolute inset-0"
+          className="absolute inset-0 bg-[position:0%_40%]"
           style={{
             backgroundImage: "url('/assets/branding/Good Full team.JPG')",
             backgroundSize: "cover",
-            backgroundPosition: "30% 40%",
+            backgroundPosition: "50% 40%",
           }}
         />
         <div
@@ -289,8 +285,8 @@ export default function TeamMembers() {
             </div>
 
             {/* Decoration */}
-            <div className="absolute" style={{top: "450px", right: "40px"}}>
-              <Jellyfish className="opacity-15" />
+            <div className="absolute top-[450px] right-[10px] md:right-[40px]">
+              <Jellyfish className="opacity-15 w-[65px] h-[100px] md:w-[130px] md:h-[200px] pointer-events-none" />
             </div>
           </div>
 
