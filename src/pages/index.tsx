@@ -198,6 +198,48 @@ function HomePage() {
               {
                 icon: (
                   <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                    <circle
+                      cx="24"
+                      cy="24"
+                      r="18"
+                      stroke="#187A72"
+                      strokeWidth="2"
+                    />
+                    <path
+                      d="M24 6 C24 6, 30 14, 30 24 C30 34, 24 42, 24 42 C24 42, 18 34, 18 24 C18 14, 24 6, 24 6Z"
+                      stroke="#00A99D"
+                      strokeWidth="2"
+                      fill="none"
+                    />
+                    <line
+                      x1="6"
+                      y1="24"
+                      x2="42"
+                      y2="24"
+                      stroke="#187A72"
+                      strokeWidth="2"
+                    />
+                    <path
+                      d="M10 15 Q24 20 38 15"
+                      stroke="#187A72"
+                      strokeWidth="1.5"
+                      fill="none"
+                    />
+                    <path
+                      d="M10 33 Q24 28 38 33"
+                      stroke="#187A72"
+                      strokeWidth="1.5"
+                      fill="none"
+                    />
+                  </svg>
+                ),
+                title: "Compete Globally",
+                description:
+                  "We represent the University of Ottawa at the MATE ROV World Championship, competing alongside top university teams from around the world.",
+              },
+              {
+                icon: (
+                  <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
                     <rect
                       x="8"
                       y="18"
@@ -252,48 +294,6 @@ function HomePage() {
                 title: "Design & Build",
                 description:
                   "We engineer custom ROVs from the ground up — designing hull structures, thruster systems, onboard electronics, and control software as a fully integrated team.",
-              },
-              {
-                icon: (
-                  <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-                    <circle
-                      cx="24"
-                      cy="24"
-                      r="18"
-                      stroke="#187A72"
-                      strokeWidth="2"
-                    />
-                    <path
-                      d="M24 6 C24 6, 30 14, 30 24 C30 34, 24 42, 24 42 C24 42, 18 34, 18 24 C18 14, 24 6, 24 6Z"
-                      stroke="#00A99D"
-                      strokeWidth="2"
-                      fill="none"
-                    />
-                    <line
-                      x1="6"
-                      y1="24"
-                      x2="42"
-                      y2="24"
-                      stroke="#187A72"
-                      strokeWidth="2"
-                    />
-                    <path
-                      d="M10 15 Q24 20 38 15"
-                      stroke="#187A72"
-                      strokeWidth="1.5"
-                      fill="none"
-                    />
-                    <path
-                      d="M10 33 Q24 28 38 33"
-                      stroke="#187A72"
-                      strokeWidth="1.5"
-                      fill="none"
-                    />
-                  </svg>
-                ),
-                title: "Compete Globally",
-                description:
-                  "We represent the University of Ottawa at the MATE ROV World Championship, competing alongside top university teams from around the world.",
               },
               {
                 icon: (

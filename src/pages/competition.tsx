@@ -35,7 +35,7 @@ export default function Competition() {
           }}
         />
         <div className="relative z-10 flex flex-col items-start px-8 md:px-16 lg:px-24 max-w-5xl">
-          <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-tight font-tetra">
+          <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold leading-tight font-tetra">
             The Competition
           </h1>
           <p className="text-lg text-gray-300 mt-4 max-w-2xl">
@@ -97,17 +97,20 @@ export default function Competition() {
               The <a className="text-teal-600 underline hover:text-teal-800 visited:text-teal-700" href="https://materovcompetition.org/world-championship" target="_blank" rel="noopener noreferrer">MATE ROV World Championships</a> take place each year in June.
               The World Championships showcase the top 60 robotics teams from 20 countries around the world.
               The location changes in each year which challenges reflecting real marine robotics issues facing the host region.
-              <br />
-              <br />
-              In past years Kelpie has competed in:
             </SectionText>
-            <ul className="list-disc pl-5 mt-2 mb-4 space-y-1 text-gray-700">
-              <li>Long Beach, California — 2022</li>
-              <li>Longmont, Colorado — 2023</li>
-              <li>Alpena, Michigan — 2025</li>
-            </ul>
+            <br />
             <SectionText>
-              The 2026 World Championships will be held in St. John's, Newfoundland and Labrador June 25-27, marking Kelpie's fourth time competing.
+              The 2027 World Championships will be held in <b>Federal Way, Washington</b>, from <b>June 24-26.</b> This marks Kelpie's fifth time competing.
+            </SectionText>
+            <br />
+            <SectionText>
+              In past years Kelpie has competed in:
+              <ul className="list-disc pl-5 mt-2 mb-4 space-y-1 text-gray-700">
+                <li>St. John's, Newfoundland and Labrador - 2026</li>
+                <li>Alpena, Michigan — 2025</li>
+                <li>Longmont, Colorado — 2023</li>
+                <li>Long Beach, California — 2022</li>
+              </ul>
             </SectionText>
           </div>
 
@@ -119,8 +122,8 @@ export default function Competition() {
               className="relative block h-full hover:opacity-90 transition-opacity"
             >
               <Image
-                src="/assets/branding/view-of-st-johns-from-battery-hotel_800.jpg"
-                alt="St. John's Newfoundland"
+                src="/assets/branding/comp_view_image.jpg"
+                alt="Federal Way, Washington"
                 fill
                 className="object-cover"
               />
