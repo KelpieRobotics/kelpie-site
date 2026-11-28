@@ -6,6 +6,17 @@
     "description": ["The Mechanical Team is responsible for designing and constructing the physical structure of the ROV and its vertical profiling float. This includes the vehicle frame, buoyancy, internal housing, and all mission-specific tools required to complete competition tasks. Using SOLIDWORKS, the team designs each component from the ground up, focusing on strength, modularity, and ease of maintenance. Parts are fabricated in-house through a combination of campus machine shop manufacturing and advanced 3D printing, allowing for rapid prototyping, iteration, and precise customization."],
     "yearsData": [
         {
+        "year": 2027,
+        "CTO": 4,
+        "Junior": null,
+        "coreMembers": [
+            89, 90, 92, 93, 91
+        ],
+        "generalMembers": [
+            95, 94, 9 
+        ]
+        },
+        {
         "year": 2026,
         "CTO": 4,
         "Junior": 8,
@@ -52,6 +63,17 @@
     "icon": "BsPlug",
     "description": ["The Electrical Team designs and builds the complete onboard electrical systems that power the ROV and vertical profiling float. Power from the surface is brought to the ROV through a long tether and connects to the electronics housed on the ROV in a watertight enclosure. The team develops custom circuit boards using Altium, including power distribution, motor and servo control, and sensor interfaces. Each board is carefully planned, designed, assembled, and tested in-house to create a compact, efficient, and dependable electrical system."],
     "yearsData": [
+        {
+        "year": 2027,
+        "CTO": 14,
+        "Junior": 19,
+        "coreMembers": [
+            18, 79, 41
+        ],
+        "generalMembers": [
+            20, 104, 80
+        ]
+        },
         {
         "year": 2026,
         "CTO": 14,
@@ -100,6 +122,15 @@
     "description": ["The Software Team develops the code that integrates all subsystems and brings the ROV and vertical profiling float to life. They program vehicle motion, tool operation, and communication between onboard electronics and the surface control station. The team also designs and maintains the operator interface, providing real-time camera feeds, sensor data, and intuitive controls. In addition, they create data analysis and automation tools tailored to the specific challenges of the competition, ensuring precise control and informed decision-making during missions."],
     "yearsData": [
         {
+        "year": 2027,
+        "CTO": 1,
+        "Junior": null,
+        "coreMembers": [
+            81,83,97,98,100, 99
+        ],
+        "generalMembers": null
+        },
+        {
         "year": 2026,
         "CTO": 1,
         "Junior": null,
@@ -145,6 +176,17 @@
     "description": ["The Logistics Team is the backbone of Kelpie Robotics’ operations and external presence. This team is responsible for securing and maintaining sponsorships, managing marketing and outreach initiatives, and representing Kelpie Robotics to partners, stakeholders, and the broader community. They lead fundraising efforts, coordinate workshops, and organize team-building activities that strengthen collaboration and culture within the team. Beyond internal operations, the Logistics Team drives social outreach, community service, and engagement initiatives that reflect our commitment to giving back and promoting STEM. Through clear documentation, professional representation, and effective communication, the Logistics Team ensures Kelpie Robotics operates smoothly, sustainably, and with a strong public identity."],
     "yearsData": [
         {
+        "year": 2027,
+        "CCO": 4,
+        "publicRelations": 85,
+        "coreMembers": [
+            89, 103, 105, 88
+        ],
+        "generalMembers": [
+            44, 86, 87, 90
+        ]
+        },
+        {
         "year": 2026,
         "CCO": 4,
         "publicRelations": 85,
@@ -173,6 +215,15 @@
     "icon": "BsWater",
     "description": ["The Float Team is responsible for designing and creating floats."],
     "yearsData": [
+        {
+        "year": 2027,
+        "CTO": 1,
+        "Junior": null,
+        "coreMembers": [
+            6, 61
+        ],
+        "generalMembers": null
+        },
         {
         "year": 2025,
         "CTO": null,

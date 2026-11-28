@@ -116,7 +116,7 @@ export default function TeamMembers() {
           <div>
             <div className="mt-5">
               {team.description.length === 1 ? (
-                <p className="text-white text-2xl ms-3">{team.description[0]}</p>
+                <p className="text-white text-xl ms-3">{team.description[0]}</p>
               ) : (
                 <ul className="text-white list-disc list-inside text-2xl">
                 {team.description.map((line) => (
