@@ -16,7 +16,7 @@ export default function TeamMembers() {
   const teams = teamData.teams;
   const years = siteConfig.years;
 
-  const [selectedYear, setSelectedYear] = useState(2026);
+  const [selectedYear, setSelectedYear] = useState(2027);
   const handleYearChange = (event) => {
     setSelectedYear(parseInt(event.target.value));
   };
@@ -138,7 +138,7 @@ export default function TeamMembers() {
                 )}
                 {team.yearsData.CCO && (
                   <div>
-                    <h2 className="text-xl mb-3 text-white font-bold">Chief Operating Officer</h2>
+                    <h2 className="text-xl mb-3 text-white font-bold">Chief Communications Officer</h2>
                     <div className="flex flex-col gap-3">
                       <MemberTemplate
                         member={getMemberById(team.yearsData.CCO)}

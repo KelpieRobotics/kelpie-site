@@ -6,11 +6,13 @@ import { useRouter } from 'next/router';
 const NAV_ITEMS = [
   { title: 'Home', url: '/' },
   {
+    title: 'Gallery', url: '/gallery'
+  },
+  {
     title: 'About',
     children: [
       { title: 'Our Team', url: '/team' },
       { title: 'Competition', url: '/competition' },
-      { title: 'Gallery', url: '/gallery' },
       { title: 'Hall of Fame', url: '/hall-of-fame'},
       { title: 'FAQ', url: '/faq'}
     ],
@@ -19,7 +21,6 @@ const NAV_ITEMS = [
     title: 'Support',
     children: [
       { title: 'Sponsors', url: '/sponsors' },
-      { title: 'Donations', url: 'https://give.uottawa.ca/page/162055/donate/1?fund.id=EN328N' },
     ],
   },
   { title: 'Contact Us', url: '/contact-us' },

@@ -1074,6 +1074,17 @@
         "image": "/assets/members/2026_members/Kishaan2026.jpg"
     },
     {
+        "id": 94,
+        "yearsActive": [
+            2027
+        ],
+        "name": "Maya Dierolf",
+        "program": "Computer Engineering",
+        "personalSite": "",
+        "linkedin": "",
+        "image": ""
+    },
+    {
         "id": 96,
         "yearsActive": [
             
@@ -1176,7 +1187,226 @@
         "personalSite": "",
         "linkedin": "",
         "image": "/assets/members/2026_members/Rita2026.jpg"
+    },
+    {
+        "id": 106,
+        "yearsActive": [
+            2027
+        ],
+        "name": "Brandon Woodward",
+        "program": "Electrical Engineering and Computing Technology",
+        "personalSite": "",
+        "linkedin": "",
+        "image": ""
+    },
+    {
+        "id": 107,
+        "yearsActive": [
+            2027
+        ],
+        "name": "Oluwayemi Peniel Oluremi",
+        "program": "Electrical Engineering and Computing Technology",
+        "personalSite": "",
+        "linkedin": "",
+        "image": ""
+    },
+    {
+        "id": 108,
+        "yearsActive": [
+            2027
+        ],
+        "name": "Derek Chen",
+        "program": "Electrical Engineering",
+        "personalSite": "",
+        "linkedin": "",
+        "image": ""
+    },
+    {
+        "id": 109,
+        "yearsActive": [
+            2027
+        ],
+        "name": "Martial Powo",
+        "program": "Electrical Engineering",
+        "personalSite": "",
+        "linkedin": "",
+        "image": ""
+    },
+    {
+        "id": 110,
+        "yearsActive": [
+            2027
+        ],
+        "name": "Ciaran Hickey",
+        "program": "Computer Engineering",
+        "personalSite": "",
+        "linkedin": "",
+        "image": ""
+    },
+    {
+        "id": 111,
+        "yearsActive": [
+            2027
+        ],
+        "name": "Sofia Jadal",
+        "program": "Electrical Engineering",
+        "personalSite": "",
+        "linkedin": "",
+        "image": ""
+    },
+    {
+        "id": 112,
+        "yearsActive": [
+            2027
+        ],
+        "name": "Mitch Niu",
+        "program": "Honours Criminology",
+        "personalSite": "",
+        "linkedin": "",
+        "image": ""
+    },
+    {
+        "id": 113,
+        "yearsActive": [
+            2027
+        ],
+        "name": "Nicole Yang",
+        "program": "Mechanical Engineering",
+        "personalSite": "",
+        "linkedin": "",
+        "image": ""
+    },
+    {
+        "id": 114,
+        "yearsActive": [
+            2027
+        ],
+        "name": "Alice Mpabuye",
+        "program": "Computer Engineering",
+        "personalSite": "",
+        "linkedin": "",
+        "image": ""
+    },
+    {
+        "id": 115,
+        "yearsActive": [
+            2027
+        ],
+        "name": "Félix Nguyen",
+        "program": "Biomedical Mechanical Engineering & Computing Technology",
+        "personalSite": "",
+        "linkedin": "",
+        "image": ""
+    },
+    {
+        "id": 116,
+        "yearsActive": [
+            2027
+        ],
+        "name": "Arya Gautam",
+        "program": "Mechanical Engineering",
+        "personalSite": "",
+        "linkedin": "",
+        "image": ""
+    },
+    {
+        "id": 117,
+        "yearsActive": [
+            2027
+        ],
+        "name": "Penda-Anna Diagne",
+        "program": "Mechanical Engineering",
+        "personalSite": "",
+        "linkedin": "",
+        "image": ""
+    },
+    {
+        "id": 118,
+        "yearsActive": [
+            2027
+        ],
+        "name": "Carisa Tran",
+        "program": "Mechanical Engineering",
+        "personalSite": "",
+        "linkedin": "",
+        "image": ""
+    },
+    {
+        "id": 119,
+        "yearsActive": [
+            2027
+        ],
+        "name": "Rafi Abdul Nabi",
+        "program": "Mechanical Engineering",
+        "personalSite": "",
+        "linkedin": "",
+        "image": ""
+    },
+    {
+        "id": 120,
+        "yearsActive": [
+            2027
+        ],
+        "name": "Karisa Tam",
+        "program": "Biomedical Mechanical Engineering",
+        "personalSite": "",
+        "linkedin": "",
+        "image": ""
+    },
+    {
+        "id": 121,
+        "yearsActive": [
+            2027
+        ],
+        "name": "Carl Tadross",
+        "program": "Software Engineering, Management Option",
+        "personalSite": "",
+        "linkedin": "",
+        "image": ""
+    },
+    {
+        "id": 122,
+        "yearsActive": [
+            2027
+        ],
+        "name": "Carolyn Zhang",
+        "program": "Computer Science",
+        "personalSite": "",
+        "linkedin": "",
+        "image": ""
+    },
+    {
+        "id": 123,
+        "yearsActive": [
+            2027
+        ],
+        "name": "Michael Atteh",
+        "program": "Masters - Computer Science",
+        "personalSite": "",
+        "linkedin": "",
+        "image": ""
+    },
+    {
+        "id": 124,
+        "yearsActive": [
+            2027
+        ],
+        "name": "Dmitry Vakulenko",
+        "program": "Computer Science and Mathematics",
+        "personalSite": "",
+        "linkedin": "",
+        "image": ""
+    },
+    {
+        "id": 125,
+        "yearsActive": [
+            2027
+        ],
+        "name": "Faz Khattak",
+        "program": "Computer Science",
+        "personalSite": "",
+        "linkedin": "",
+        "image": ""
     }
-    
 ]
 }
