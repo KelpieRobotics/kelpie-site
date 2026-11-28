@@ -13,7 +13,7 @@ const NAV_ITEMS = [
     children: [
       { title: 'Our Team', url: '/team' },
       { title: 'Competition', url: '/competition' },
-      { title: 'Hall of Fame', url: '/hall-of-fame'},
+      { title: 'Past ROVs', url: '/hall-of-fame'},
       { title: 'FAQ', url: '/faq'}
     ],
   },
