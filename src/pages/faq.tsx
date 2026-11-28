@@ -296,12 +296,11 @@ export default function Competition() {
           Applications open at the beginning of September each year with a few
           slots often becoming available in the Winter term as well.
           <br />
-          Fill in this form to be notified when our applications open in
-          September!
+          Fill in this form to be notified when our applications are open!
           <br/>
           <br></br>
 
-          <a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=sdof1BV-_Uy1-nIA5U3rax6G2TQDhZhNtWML1bg29_tUMlFZVkc0RU45Rlk3UlBTUFA3RUFMVEswTyQlQCN0PWcu" className="text-white bg-teal-600
+          <a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=sdof1BV-_Uy1-nIA5U3ra2dM9YmWWVVFnvoT2lxp2YNUMk1DWTZIUlY2WU5TOTlORFRSUzBVTzgyTy4u" className="text-white bg-teal-600
           box-border border border-transparent hover:bg-teal-700 focus:ring-4 focus:ring-teal-400 
           shadow-xs text-xl font-bold leading-5 rounded-xl text-sm px-4 py-3 focus:outline-none font-tetra" target="_blank">Sign Up Today</a>
 
