@@ -253,5 +253,19 @@
         }
     ]
     }
-]
+],
+"leadership": {
+    "name": "Leadership Team",
+    "icon": "BsBriefcase",
+    "description": ["Our current leadership that drvies our team forward!"],
+    "members": {
+        "CEO": 4,
+        "CVO": 1,
+        "CSO": 98,
+        "M_CTO": 4,
+        "E_CTO": 14,
+        "S_CTO": 83,
+        "L_CCO": 85
+    }
+}
 }
