@@ -73,7 +73,7 @@ export default function Sponsors() {
     return acc;
   }, []);
 
-  const currentYear = years[0] || 2026;
+  const currentYear = years[0] || 2027;
   const currentSponsors = sponsors.filter((sponsor) =>
     sponsor.yearsActive.includes(currentYear),
   );

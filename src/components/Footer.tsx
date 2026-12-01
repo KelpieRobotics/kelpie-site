@@ -91,7 +91,7 @@ export default function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={s.label}
-                  className="pr-2 rounded-lg text-white/70 hover:text-white hover:bg-white/10 transition-colors duration-150"
+                  className="rounded-lg text-white/70 hover:text-white hover:bg-white/10 transition-colors duration-150"
                 >
                   {s.icon}
                 </a>

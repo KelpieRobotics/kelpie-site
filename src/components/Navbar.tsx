@@ -6,9 +6,6 @@ import { useRouter } from 'next/router';
 const NAV_ITEMS = [
   { title: 'Home', url: '/' },
   {
-    title: 'Gallery', url: '/gallery'
-  },
-  {
     title: 'About',
     children: [
       { title: 'Our Team', url: '/team' },
@@ -18,10 +15,10 @@ const NAV_ITEMS = [
     ],
   },
   {
-    title: 'Support',
-    children: [
-      { title: 'Sponsors', url: '/sponsors' },
-    ],
+    title: 'Gallery', url: '/gallery'
+  },
+  {
+    title: 'Sponsors', url: '/sponsors'
   },
   { title: 'Contact Us', url: '/contact-us' },
 ];

@@ -95,7 +95,7 @@ export default function TeamMembers() {
       <div className="bg-teal-600 rounded-xl shadow-lg flex-1 p-6 m-2">
         <div
           onClick={() => setCollapsed((prev) => !prev)}
-          className="flex justify-between items-center"
+          className="flex justify-between items-center cursor-pointer"
         >
           <div className="flex gap-3">
             <IconImport name={team.icon} />
@@ -268,7 +268,7 @@ export default function TeamMembers() {
                 <p>
                   Kelpie Robotics was founded in 2022 by a group of passionate
                   engineering students at the University of Ottawa. At the
-                  forefront of this initiative was our current CEO, Juan Hiedra
+                  forefront of this initiative was our founder, Juan Hiedra
                   Primera, who sought to create a hands-on environment where
                   students could apply their technical knowledge to real-world
                   ocean challenges through robotics.

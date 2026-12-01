@@ -46,10 +46,9 @@ function HomePage() {
             Into Innovation
           </h1>
           <p
-            className={`text-lg md:text-xl text-white/80 mb-8 max-w-xl leading-relaxed transition-all duration-700 delay-100' : 'opacity-0 translate-y-4'}`}
+            className={`text-lg md:text-xl text-white/80 mb-8 max-w-[500px] leading-relaxed transition-all duration-700 delay-100' : 'opacity-0 translate-y-4'}`}
           >
-            University of Ottawa's student-led underwater robotics team,
-            competing on the world stage since 2022.
+            University of Ottawa's student-led underwater robotics team, competing on the world stage since 2022.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 mb-6">
             <Link
